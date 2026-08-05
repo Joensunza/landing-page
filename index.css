@@ -194,3 +194,11 @@ div button{
     border: 2px solid #ffffff;
     font-weight: bold;
 }
+
+.footer-bottom{
+    background-color: #1F2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    height: 50px;
+}
