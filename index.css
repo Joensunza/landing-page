@@ -156,3 +156,41 @@ div a{
     margin-top: 20px;
     padding: 10px 20px;
 }
+
+/* Footer section starts here */
+.footer{
+    background-color: #ffffff;
+    padding: 20px 20px;
+    height: 300px;
+}
+/*footer-section starts here*/
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 80%;
+    background-color:#008bfd;
+    border-radius: 10px;
+    margin: 60px auto;
+    height: 150px;
+    color:#ffffff;
+}
+
+.footer-container{
+    
+    padding: 20px 90px;
+}
+
+div button{
+    background-color: #008bfd;
+    padding: 10px 20px;
+    color: #fcfcfc;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin:0px 100px;
+    border: 2px solid #ffffff;
+    font-weight: bold;
+}
